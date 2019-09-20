@@ -7,3 +7,12 @@ sudo apt install ipython3
 ```
 ipython3
 ```
+### PIP
+```
+sudo apt install python-pip
+```
+
+### Flask
+```
+pip install Flask
+```
